@@ -1,0 +1,9 @@
+2025-08-16 13:21:06.728 | ERROR    | __main__:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-16 13:21:30.125 | ERROR    | __main__:run_rt_recognition:12 - Model not found. Train first (python trainer.py)
+2025-08-16 13:25:39.868 | ERROR    | __main__:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-16 13:25:56.804 | ERROR    | __main__:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-16 13:55:19.815 | ERROR    | __main__:run_rt_recognition:12 - Model not found. Train first (python trainer.py)
+2025-08-16 14:04:15.026 | ERROR    | trainer:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-19 20:49:16.287 | ERROR    | trainer:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-20 00:50:08.467 | ERROR    | trainer:train_model:28 - No training images found. Add samples under data/dataset/<person>.
+2025-08-20 00:50:27.019 | ERROR    | trainer:train_model:28 - No training images found. Add samples under data/dataset/<person>.
